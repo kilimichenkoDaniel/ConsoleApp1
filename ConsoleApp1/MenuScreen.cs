@@ -18,6 +18,19 @@ public class MenuScreen : Screen
     // перевизначення метода з базового класа Screen
     public override void Show(ScreenManager screenManager)
     {
-        
+        ConsoleKey key;
+        do
+        {
+            Draw();
+            key = Console.ReadKey(true).Key;
+
+
+
+        } while (true);
+    }
+
+    private void Draw()
+    {
+
     }
 }
