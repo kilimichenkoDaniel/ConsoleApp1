@@ -8,6 +8,8 @@ public class ScreenManager
 
     public void Navigate(string screenName)
     {
+
+        Console.Clear();
         if (_screens.TryGetValue(screenName, out var screen))
             screen.Show(this);
         else
